@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+header {
+    background-color: #102f53;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+header p {
+    background-color: white;
+    color: gray;
+    font-size: 12px;
+    padding: 5px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #183653;
+    color: white;
+    padding: 12px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    width: 35%;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #245781;
+    padding: 12px;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #d9e8f5;
+    padding: 40px;
+    min-height: 220px;
+}
+
+.hero h1 {
+    color: #173e65;
+    font-size: 30px;
+}
+
+.hero p {
+    margin: 10px 0;
+    color: gray;
+}
+
+button {
+    background-color: #e6a900;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #bd8500;
+}
+
+.bags {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.bag {
+    width: 65px;
+    height: 90px;
+    border-radius: 10px;
+}
+
+.orange {
+    background-color: orange;
+}
+
+.blue {
+    background-color: #2799b5;
+    height: 110px;
+}
+
+.red {
+    background-color: tomato;
+    height: 80px;
+}
+
+@media (max-width: 600px) {
+
+    .topbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .bags {
+        justify-content: center;
+    }
+}
