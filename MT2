@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MT-2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>ShopSmart</h2>
+        <p>A responsive online shopping navigation layout.</p>
+    </header>
+
+    <div class="topbar">
+        <h3> ShopSmart</h3>
+
+        <input type="text" placeholder="Search products...">
+
+        <span>Cart | </span>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Categories</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact Us</a>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h1>Shop Smart.<br>Live Better.</h1>
+            <p>Discover products for everyday life.</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="bags">
+            <div class="bag orange"></div>
+            <div class="bag blue"></div>
+            <div class="bag red"></div>
+        </div>
+    </section>
+
+</body>
+</html>
